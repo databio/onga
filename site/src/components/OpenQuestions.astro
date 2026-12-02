@@ -3,17 +3,19 @@
 // nothing when it has none. The count is the number of review topics that list
 // the SID in curation/review.json (open-questions.json, written by
 // scripts/build-data.js). Build-time only; no client code. `size="base"` is the
-// body-text link used in a term page's fact table; the default is the small
-// link used beside names in lists.
+// body-text link used in a term page's fact table; `size="count"` is just the
+// number, for an "Open questions" table column; the default is the small link
+// used beside names in lists.
 //
 // Tailwind v4 scans source for class names, so every class string below is a
 // full literal; never build one by concatenation.
 import { openQuestionCount } from '../lib/browse';
 
-interface Props { sid?: string; size?: 'xs' | 'base' }
+interface Props { sid?: string; size?: 'xs' | 'base' | 'count' }
 const { sid, size = 'xs' } = Astro.props;
 const count = openQuestionCount(sid);
-const cls = size === 'base'
+const words = count === 1 ? '1 open question' : `${count} open questions`;
+const cls = size === 'base' || size === 'count'
   ? 'text-blue-700 underline underline-offset-2 hover:text-blue-900'
   : 'text-xs text-blue-600 underline hover:text-blue-800 whitespace-nowrap';
 ---
@@ -21,9 +23,9 @@ const cls = size === 'base'
 {count > 0 && (
   <a
     href={`https://curate.databio.org/p/onga/q?sid=${encodeURIComponent(sid!)}`}
-    title="Answer on curate.databio.org"
+    title={size === 'count' ? `${words}: answer on curate.databio.org` : 'Answer on curate.databio.org'}
     target="_blank"
     rel="noreferrer"
     class={cls}
-  >{count === 1 ? '1 open question' : `${count} open questions`}</a>
+  >{size === 'count' ? count : words}</a>
 )}
