@@ -1,0 +1,21 @@
+---
+// One label | value row of a term page's fact table (inside a <dl>). Below the
+// sm breakpoint the label sits above the value. `href` makes the label a link
+// (dotted underline) to an explanation; `title` is its hover text.
+//
+// Tailwind v4 scans source for class names, so every class string below is a
+// full literal; never build one by concatenation.
+interface Props { label: string; href?: string; title?: string }
+const { label, href, title } = Astro.props;
+---
+
+<div class="grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-x-6 gap-y-1 py-3 border-t border-gray-100">
+  <dt class="text-sm text-gray-500 sm:pt-0.5">
+    {href ? (
+      <a href={href} title={title} class="underline decoration-dotted underline-offset-4 hover:text-gray-800">{label}</a>
+    ) : (
+      <span title={title}>{label}</span>
+    )}
+  </dt>
+  <dd class="text-gray-800 min-w-0"><slot /></dd>
+</div>

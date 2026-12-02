@@ -1,0 +1,167 @@
+---
+// A FeatureType or DataType term page: breadcrumb, title, then one label | value
+// fact table. Each fact appears once: the breadcrumb says which vocabulary, the
+// Category row also lists the category's other terms, and every outside term is
+// written one way (ExternalTerm). Rows with no data are not rendered.
+//
+// Tailwind v4 scans source for class names, so every class string below is a
+// full literal; never build one by concatenation.
+import { url } from '../lib/url';
+import Layout from '../layouts/Layout.astro';
+import FactRow from './FactRow.astro';
+import ExternalTerm from './ExternalTerm.astro';
+import OpenQuestions from './OpenQuestions.astro';
+import { openQuestionCount, termSid } from '../lib/browse';
+import { matchWord } from '../lib/match';
+import featureTypes from '../data/feature-types.json';
+import dataTypes from '../data/data-types.json';
+import featureTypesByCategory from '../data/feature-types-by-category.json';
+import dataTypesByCategory from '../data/data-types-by-category.json';
+
+interface Props { term: any; kind: 'feature' | 'data' }
+const { term, kind } = Astro.props;
+
+const vocab = kind === 'feature'
+  ? { title: 'FeatureTypes', path: '/feature-types', byCategory: featureTypesByCategory as any }
+  : { title: 'DataTypes', path: '/data-types', byCategory: dataTypesByCategory as any };
+
+const LINK = 'text-blue-700 underline underline-offset-2 hover:text-blue-900';
+
+const others = (vocab.byCategory[term.category] || []).filter((t: any) => t.slug !== term.slug);
+
+// term.seeAlso holds see_also term names and free-text keywords, merged by
+// scripts/build-data.js. Link each name that is an ONGA term in either
+// vocabulary; show the rest as plain text.
+function findTerm(name: string) {
+  const key = name.toLowerCase();
+  const slug = key.replace(/[^a-z0-9]+/g, '_');
+  const match = (t: any) => t.name.toLowerCase() === key || t.slug === slug;
+  const f = (featureTypes as any[]).find(match);
+  if (f) return { name, href: url(`/feature-types/${f.slug}`) };
+  const d = (dataTypes as any[]).find(match);
+  if (d) return { name, href: url(`/data-types/${d.slug}`) };
+  return { name, href: null };
+}
+const seeAlso = (term.seeAlso || []).map(findTerm);
+
+const edam = term.edamMapping;
+const edamHref = edam ? `http://edamontology.org/${edam.edamId.replace('edam:', '')}` : '';
+
+// Element type: the SO class(es) each row is an instance of. Each class's
+// comment is on its onga:has_element_type row in soMapping.
+const elementRows = (term.soMapping || []).filter((m: any) => m.predicate === 'onga:has_element_type');
+const elementNote = (soId: string) => elementRows.find((m: any) => m.soId === soId)?.comment;
+const elementClasses = term.elementType?.classes || [];
+const elementFit = term.elementType?.fit;
+const relatedSo = (term.soMapping || []).filter((m: any) => m.predicate !== 'onga:has_element_type');
+
+const sid = termSid(term.ongaId);
+const questions = openQuestionCount(sid);
+---
+
+<Layout title={term.name} description={term.description}>
+  <nav class="text-sm text-gray-500 mb-6">
+    <a href={url('/')} class="hover:text-gray-700">Home</a>
+    <span class="mx-2">/</span>
+    <a href={url(vocab.path)} class="hover:text-gray-700">{vocab.title}</a>
+    <span class="mx-2">/</span>
+    <span class="text-gray-900">{term.name}</span>
+  </nav>
+
+  <article class="bg-white rounded-lg shadow-sm p-6">
+    <h1 class="text-3xl font-bold text-gray-900 mb-4">{term.name}</h1>
+
+    <dl>
+      <FactRow label="Definition">
+        {term.description || <span class="text-gray-500">No definition yet.</span>}
+      </FactRow>
+
+      <FactRow label="ONGA ID" title="Permanent ONGA term id">
+        <code class="text-gray-600">{term.ongaId}</code>
+      </FactRow>
+
+      <FactRow label="Category">
+        <a href={url(`${vocab.path}#${term.category}`)} class={LINK}>{term.category}</a>
+        {others.length > 0 && (
+          <p class="text-sm text-gray-500 mt-0.5">
+            Others in this category:{' '}
+            {others.map((t: any, i: number) => (
+              <Fragment>{i > 0 && ', '}<a href={url(`${vocab.path}/${t.slug}`)} class={LINK}>{t.name}</a></Fragment>
+            ))}
+          </p>
+        )}
+      </FactRow>
+
+      {edam && (
+        <FactRow label="EDAM">
+          <ExternalTerm
+            href={edamHref}
+            id={edam.edamId}
+            label={edam.edamLabel}
+            match={matchWord(edam.predicate)}
+            matchTitle={`skos:${edam.predicate}`}
+            note={edam.comment}
+          />
+        </FactRow>
+      )}
+
+      {elementClasses.length > 0 && (
+        <FactRow label="Each row is a" href={url('/about#sets-vs-elements')} title="onga:has_element_type. This term names a set; its rows are instances of this Sequence Ontology class.">
+          {elementClasses.length > 1 && (
+            <p class="text-gray-600" title={`element_type_fit: ${elementFit}`}>One of these (mixed set) · {matchWord(elementFit)}</p>
+          )}
+          <div class="space-y-1">
+            {elementClasses.map((c: any) => (
+              <ExternalTerm
+                href={c.url}
+                id={c.id}
+                label={c.label}
+                match={elementClasses.length === 1 ? matchWord(elementFit) : undefined}
+                matchTitle={`element_type_fit: ${elementFit}`}
+                note={elementNote(c.id)}
+              />
+            ))}
+          </div>
+        </FactRow>
+      )}
+
+      {elementClasses.length === 0 && term.elementTypeFit === 'not_applicable' && (
+        <FactRow label="Each row is a" href={url('/about#sets-vs-elements')} title="onga:has_element_type. This term names a set; its rows are instances of a Sequence Ontology class, when one applies.">
+          Not a sequence feature <span class="text-gray-600" title="element_type_fit: not_applicable">· reviewed</span>
+          <p class="text-sm text-gray-500 mt-0.5">Rows are values, matrices, models or edges, so there is no SO element type.</p>
+        </FactRow>
+      )}
+
+      {relatedSo.length > 0 && (
+        <FactRow label={relatedSo.length > 1 ? 'Related SO classes' : 'Related SO class'}>
+          <div class="space-y-1">
+            {relatedSo.map((m: any) => (
+              <ExternalTerm
+                href={m.soUrl}
+                id={m.soId}
+                label={m.soLabel}
+                match={matchWord(m.predicate)}
+                matchTitle={m.predicate}
+                note={m.comment}
+              />
+            ))}
+          </div>
+        </FactRow>
+      )}
+
+      {seeAlso.length > 0 && (
+        <FactRow label="See also">
+          {seeAlso.map((s: any, i: number) => (
+            <Fragment>{i > 0 && ', '}{s.href ? <a href={s.href} class={LINK}>{s.name}</a> : s.name}</Fragment>
+          ))}
+        </FactRow>
+      )}
+
+      {questions > 0 && (
+        <FactRow label="Open questions">
+          <OpenQuestions sid={sid} size="base" /> <span class="text-gray-500">on curate.databio.org</span>
+        </FactRow>
+      )}
+    </dl>
+  </article>
+</Layout>

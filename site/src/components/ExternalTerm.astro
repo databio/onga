@@ -1,0 +1,25 @@
+---
+// One outside term (EDAM, SO), written the same way everywhere on a term page:
+// name as a link with ↗, its id in gray, "· match word", and an optional gray
+// note under it (the mapping's comment). `matchTitle` is the hover text on the
+// match word (the raw predicate or fit, e.g. "skos:broadMatch").
+//
+// Tailwind v4 scans source for class names, so every class string below is a
+// full literal; never build one by concatenation.
+interface Props {
+  href: string;
+  id: string;
+  label?: string;
+  match?: string;
+  matchTitle?: string;
+  note?: string;
+}
+const { href, id, label, match, matchTitle, note } = Astro.props;
+---
+
+<div>
+  <a href={href} target="_blank" rel="noopener" class="text-blue-700 underline underline-offset-2 hover:text-blue-900">{label || id}</a><svg class="inline-block w-3 h-3 ml-0.5 align-baseline text-gray-400" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5" /></svg>
+  {label && <code class="text-sm text-gray-500 ml-1.5">{id}</code>}
+  {match && <span class="text-gray-600 whitespace-nowrap ml-1" title={matchTitle}>· {match}</span>}
+  {note && <p class="text-sm text-gray-500 mt-0.5">{note}</p>}
+</div>
