@@ -94,7 +94,7 @@ tracks:
     types:
       - id: links
         title: Links to other ontologies
-        question: Does this term match a term in another ontology (EDAM, SO, PATO, ...)?
+        question: Does this term match a term in another ontology?
         help: The AI model found possible matches, or there's a link that no one has checked.
         rules: [mapping-suggestion, no-mapping-at-all, unmapped-high-usage, unreviewed-mapping, coverage-gap]
         answers_kind: links
