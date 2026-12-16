@@ -8,14 +8,17 @@
 # `fallback: true` when none match. `answers_kind` names the answer builder a
 # review page uses for that type's buttons (links, definitions, duplicates,
 # structure, keep-or-cut, fields, signoff). `help` is one short line under
-# the type page's question.
+# the type page's question, shown as "Why we ask" when an item has no reason of its own.
 #
 # Version 2 keys: `title` (display name, also `{project}` in default answer
-# rationales), `reasons` (finding rule -> plain words; see the README) and
+# rationales), `description` (one sentence on the site's home page), `reasons` (finding rule -> plain words; see the README) and
 # `answers` (per answers_kind settings).
 
 version: 2
 title: ONGA
+description: >-
+  ONGA (Ontology of Genomic Annotations) is a shared set of terms and fields for
+  describing what is in a genomic data file.
 
 reasons:
   no-mapping-at-all:
@@ -40,7 +43,7 @@ reasons:
   todo-marker:
     pattern: 'comment (?P<note>.*)$'
     text: "Has a TODO note: {note}"
-    else: "Has a TODO note: {message}"
+    else: Its text has a TODO or placeholder note.
   similar-terms:
     pattern: 'similarity (?P<score>[\d.]+)'
     text: Reads almost the same as "{other}" ({score:.0%} similar).
@@ -92,13 +95,13 @@ tracks:
       - id: links
         title: Links to other ontologies
         question: Does this term match a term in another ontology (EDAM, SO, PATO, ...)?
-        help: Suggested by a matcher, or added earlier and never checked.
+        help: The AI matcher suggested a match, or a link was added and never checked.
         rules: [mapping-suggestion, no-mapping-at-all, unmapped-high-usage, unreviewed-mapping, coverage-gap]
         answers_kind: links
       - id: duplicates
         title: Near-duplicates
         question: Is this the same thing as another term, or two ideas glued together?
-        help: Terms that read almost the same, or might split into parts.
+        help: The AI matcher found terms that read almost the same.
         rules: [similar-terms, residual-compound, inline-enum]
         answers_kind: duplicates
       - id: keep-or-cut
@@ -116,7 +119,7 @@ tracks:
       - id: signoff
         title: Sign-off
         question: Nothing was flagged. Is this right as it is?
-        help: No known problems; nobody has looked yet.
+        help: Nobody has checked this one yet.
         rules: []
         fallback: true
         answers_kind: signoff
@@ -153,7 +156,7 @@ tracks:
       - id: signoff
         title: Sign-off
         question: Nothing was flagged. Is this right as it is?
-        help: No known problems; nobody has looked yet.
+        help: Nobody has checked this one yet.
         rules: []
         fallback: true
         answers_kind: signoff

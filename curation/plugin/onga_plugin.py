@@ -447,6 +447,15 @@ def onga_handlers():
 #
 # Run at snapshot time only (snapshot.review_hooks); results ride in the bundle.
 
+#: The embeddings report cuts definitions at this length (report_generator.py).
+REPORT_DEFINITION_LENGTH = 200
+
+
+def _mark_cut(text):
+    """Say so when the report cut a definition off."""
+    return f"{text.rstrip()}…" if text and len(text) == REPORT_DEFINITION_LENGTH else text
+
+
 def mapping_suggestions(wb):
     """{finding id: {object, label, source, score, definition}} for every
     suggested mapping in the embeddings mapping report (the same file and ids
@@ -460,7 +469,7 @@ def mapping_suggestions(wb):
         for m in t.get("suggested_mappings") or []:
             out[m["id"]] = {"object": m["term_id"], "label": m.get("term_name"),
                             "source": m.get("ontology"), "score": m.get("similarity"),
-                            "definition": m.get("definition")}
+                            "definition": _mark_cut(m.get("definition"))}
     return out
 
 

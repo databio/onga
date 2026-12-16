@@ -32634,6 +32634,7 @@
  "review_types": {
   "version": 2,
   "title": "ONGA",
+  "description": "ONGA (Ontology of Genomic Annotations) is a shared set of terms and fields for describing what is in a genomic data file.",
   "reasons": {
    "no-mapping-at-all": {
     "text": "Not linked to any outside ontology.",
@@ -32671,7 +32672,7 @@
    "todo-marker": {
     "pattern": "comment (?P<note>.*)$",
     "text": "Has a TODO note: {note}",
-    "else": "Has a TODO note: {message}"
+    "else": "Its text has a TODO or placeholder note."
    },
    "similar-terms": {
     "pattern": "similarity (?P<score>[\\d.]+)",
@@ -32759,7 +32760,7 @@
       "id": "links",
       "title": "Links to other ontologies",
       "question": "Does this term match a term in another ontology (EDAM, SO, PATO, ...)?",
-      "help": "Suggested by a matcher, or added earlier and never checked.",
+      "help": "The AI matcher suggested a match, or a link was added and never checked.",
       "rules": [
        "mapping-suggestion",
        "no-mapping-at-all",
@@ -32773,7 +32774,7 @@
       "id": "duplicates",
       "title": "Near-duplicates",
       "question": "Is this the same thing as another term, or two ideas glued together?",
-      "help": "Terms that read almost the same, or might split into parts.",
+      "help": "The AI matcher found terms that read almost the same.",
       "rules": [
        "similar-terms",
        "residual-compound",
@@ -32808,7 +32809,7 @@
       "id": "signoff",
       "title": "Sign-off",
       "question": "Nothing was flagged. Is this right as it is?",
-      "help": "No known problems; nobody has looked yet.",
+      "help": "Nobody has checked this one yet.",
       "rules": [],
       "fallback": true,
       "answers_kind": "signoff"
@@ -32873,7 +32874,7 @@
       "id": "signoff",
       "title": "Sign-off",
       "question": "Nothing was flagged. Is this right as it is?",
-      "help": "No known problems; nobody has looked yet.",
+      "help": "Nobody has checked this one yet.",
       "rules": [],
       "fallback": true,
       "answers_kind": "signoff"
@@ -38702,7 +38703,7 @@
    "label": "read",
    "source": "so",
    "score": 0.5027,
-   "definition": "A sequence obtained from a single sequencing experiment. Typically a read is produced when a base calling program interprets information from a chromatogram trace file produced from a sequencing machi"
+   "definition": "A sequence obtained from a single sequencing experiment. Typically a read is produced when a base calling program interprets information from a chromatogram trace file produced from a sequencing machi…"
   },
   "map:d4a5077effff": {
    "object": "SO:0000013",
@@ -39045,14 +39046,14 @@
    "label": "fragment_assembly",
    "source": "so",
    "score": 0.5409,
-   "definition": "A fragment assembly is a genome assembly that orders overlapping fragments of the genome based on landmark sequences. The base pair distance between the landmarks is known allowing additivity of lengt"
+   "definition": "A fragment assembly is a genome assembly that orders overlapping fragments of the genome based on landmark sequences. The base pair distance between the landmarks is known allowing additivity of lengt…"
   },
   "map:acca0bd03c59": {
    "object": "SO:0000719",
    "label": "ultracontig",
    "source": "so",
    "score": 0.5326,
-   "definition": "An ordered and oriented set of scaffolds based on somewhat weaker sets of inferential evidence such as one set of mate pair reads together with supporting evidence from ESTs or location of markers fro"
+   "definition": "An ordered and oriented set of scaffolds based on somewhat weaker sets of inferential evidence such as one set of mate pair reads together with supporting evidence from ESTs or location of markers fro…"
   },
   "map:e8ade625b104": {
    "object": "SO:0000279",
@@ -39143,14 +39144,14 @@
    "label": "read",
    "source": "so",
    "score": 0.5649,
-   "definition": "A sequence obtained from a single sequencing experiment. Typically a read is produced when a base calling program interprets information from a chromatogram trace file produced from a sequencing machi"
+   "definition": "A sequence obtained from a single sequencing experiment. Typically a read is produced when a base calling program interprets information from a chromatogram trace file produced from a sequencing machi…"
   },
   "map:4b0cea6a1450": {
    "object": "SO:0001486",
    "label": "standard_draft",
    "source": "so",
    "score": 0.5541,
-   "definition": "The status of a whole genome sequence, where the data is minimally filtered or un-filtered, from any number of sequencing platforms, and is assembled into contigs. Genome sequence of this quality may "
+   "definition": "The status of a whole genome sequence, where the data is minimally filtered or un-filtered, from any number of sequencing platforms, and is assembled into contigs. Genome sequence of this quality may…"
   },
   "map:4cb2c0cf5731": {
    "object": "SO:0001931",
@@ -39213,14 +39214,14 @@
    "label": "multiplexing_sequence_identifier",
    "source": "so",
    "score": 0.5724,
-   "definition": "A nucleic tag which is used in a ligation step of library preparation process to allow pooling of samples while maintaining ability to identify individual source material and creation of a multiplexed"
+   "definition": "A nucleic tag which is used in a ligation step of library preparation process to allow pooling of samples while maintaining ability to identify individual source material and creation of a multiplexed…"
   },
   "map:a8c3031d88f6": {
    "object": "SO:0000150",
    "label": "read",
    "source": "so",
    "score": 0.5436,
-   "definition": "A sequence obtained from a single sequencing experiment. Typically a read is produced when a base calling program interprets information from a chromatogram trace file produced from a sequencing machi"
+   "definition": "A sequence obtained from a single sequencing experiment. Typically a read is produced when a base calling program interprets information from a chromatogram trace file produced from a sequencing machi…"
   },
   "map:4d52a00757c6": {
    "object": "SO:0001424",
@@ -39255,21 +39256,21 @@
    "label": "cis_regulatory_module",
    "source": "so",
    "score": 0.5742,
-   "definition": "A regulatory region where transcription factor binding sites are clustered to regulate various aspects of transcription activities. (CRMs can be located a few kb to hundreds of kb upstream of the core"
+   "definition": "A regulatory region where transcription factor binding sites are clustered to regulate various aspects of transcription activities. (CRMs can be located a few kb to hundreds of kb upstream of the core…"
   },
   "map:2312362cfe10": {
    "object": "SO:0000627",
    "label": "insulator",
    "source": "so",
    "score": 0.5716,
-   "definition": "A regulatory region that 1) when located between a CRM and a gene's promoter prevents the CRM from modulating that genes expression and 2) acts as a chromatin boundary element or barrier that can bloc"
+   "definition": "A regulatory region that 1) when located between a CRM and a gene's promoter prevents the CRM from modulating that genes expression and 2) acts as a chromatin boundary element or barrier that can bloc…"
   },
   "map:0c5d936524cf": {
    "object": "SO:0002190",
    "label": "enhancer_blocking_element",
    "source": "so",
    "score": 0.5589,
-   "definition": "A transcriptional cis regulatory region that when located between an enhancer and a gene's promoter prevents the enhancer from modulating the expression of the gene. Sometimes referred to as an insula"
+   "definition": "A transcriptional cis regulatory region that when located between an enhancer and a gene's promoter prevents the enhancer from modulating the expression of the gene. Sometimes referred to as an insula…"
   },
   "map:f2ae6dbb7a69": {
    "object": "SO:0001468",
@@ -39297,7 +39298,7 @@
    "label": "read",
    "source": "so",
    "score": 0.5752,
-   "definition": "A sequence obtained from a single sequencing experiment. Typically a read is produced when a base calling program interprets information from a chromatogram trace file produced from a sequencing machi"
+   "definition": "A sequence obtained from a single sequencing experiment. Typically a read is produced when a base calling program interprets information from a chromatogram trace file produced from a sequencing machi…"
   },
   "map:519277342091": {
    "object": "SO:0001425",
@@ -39339,7 +39340,7 @@
    "label": "fragment_assembly",
    "source": "so",
    "score": 0.5268,
-   "definition": "A fragment assembly is a genome assembly that orders overlapping fragments of the genome based on landmark sequences. The base pair distance between the landmarks is known allowing additivity of lengt"
+   "definition": "A fragment assembly is a genome assembly that orders overlapping fragments of the genome based on landmark sequences. The base pair distance between the landmarks is known allowing additivity of lengt…"
   },
   "map:d438a7c5f379": {
    "object": "SO:0001683",
@@ -39381,7 +39382,7 @@
    "label": "cis_regulatory_module",
    "source": "so",
    "score": 0.5875,
-   "definition": "A regulatory region where transcription factor binding sites are clustered to regulate various aspects of transcription activities. (CRMs can be located a few kb to hundreds of kb upstream of the core"
+   "definition": "A regulatory region where transcription factor binding sites are clustered to regulate various aspects of transcription activities. (CRMs can be located a few kb to hundreds of kb upstream of the core…"
   },
   "map:7e51c48e9967": {
    "object": "SO:0002382",
@@ -39486,7 +39487,7 @@
    "label": "fragment_assembly",
    "source": "so",
    "score": 0.5925,
-   "definition": "A fragment assembly is a genome assembly that orders overlapping fragments of the genome based on landmark sequences. The base pair distance between the landmarks is known allowing additivity of lengt"
+   "definition": "A fragment assembly is a genome assembly that orders overlapping fragments of the genome based on landmark sequences. The base pair distance between the landmarks is known allowing additivity of lengt…"
   },
   "map:d382c3a8c7cc": {
    "object": "SO:0000353",
@@ -39668,7 +39669,7 @@
    "label": "LINE_element",
    "source": "so",
    "score": 0.5888,
-   "definition": "A dispersed repeat family with many copies, each from 1 to 6 kb long. New elements are generated by retroposition of a transcribed copy. Typically the LINE contains 2 ORF's one of which is reverse tra"
+   "definition": "A dispersed repeat family with many copies, each from 1 to 6 kb long. New elements are generated by retroposition of a transcribed copy. Typically the LINE contains 2 ORF's one of which is reverse tra…"
   },
   "map:479caf7fd2d0": {
    "object": "SO:0000338",
@@ -39696,7 +39697,7 @@
    "label": "QTL",
    "source": "so",
    "score": 0.5377,
-   "definition": "A quantitative trait locus (QTL) is a polymorphic locus which contains alleles that differentially affect the expression of a continuously distributed phenotypic trait. Usually it is a marker describe"
+   "definition": "A quantitative trait locus (QTL) is a polymorphic locus which contains alleles that differentially affect the expression of a continuously distributed phenotypic trait. Usually it is a marker describe…"
   },
   "map:b24bab216ab1": {
    "object": "SO:0001505",
@@ -39717,14 +39718,14 @@
    "label": "standard_draft",
    "source": "so",
    "score": 0.5684,
-   "definition": "The status of a whole genome sequence, where the data is minimally filtered or un-filtered, from any number of sequencing platforms, and is assembled into contigs. Genome sequence of this quality may "
+   "definition": "The status of a whole genome sequence, where the data is minimally filtered or un-filtered, from any number of sequencing platforms, and is assembled into contigs. Genome sequence of this quality may…"
   },
   "map:7438da0d4d20": {
    "object": "SO:0000771",
    "label": "QTL",
    "source": "so",
    "score": 0.6074,
-   "definition": "A quantitative trait locus (QTL) is a polymorphic locus which contains alleles that differentially affect the expression of a continuously distributed phenotypic trait. Usually it is a marker describe"
+   "definition": "A quantitative trait locus (QTL) is a polymorphic locus which contains alleles that differentially affect the expression of a continuously distributed phenotypic trait. Usually it is a marker describe…"
   },
   "map:506702b54dac": {
    "object": "SO:0001774",
@@ -39920,7 +39921,7 @@
    "label": "read",
    "source": "so",
    "score": 0.6263,
-   "definition": "A sequence obtained from a single sequencing experiment. Typically a read is produced when a base calling program interprets information from a chromatogram trace file produced from a sequencing machi"
+   "definition": "A sequence obtained from a single sequencing experiment. Typically a read is produced when a base calling program interprets information from a chromatogram trace file produced from a sequencing machi…"
   },
   "map:aed25285b326": {
    "object": "SO:0001424",
@@ -39934,7 +39935,7 @@
    "label": "standard_draft",
    "source": "so",
    "score": 0.5688,
-   "definition": "The status of a whole genome sequence, where the data is minimally filtered or un-filtered, from any number of sequencing platforms, and is assembled into contigs. Genome sequence of this quality may "
+   "definition": "The status of a whole genome sequence, where the data is minimally filtered or un-filtered, from any number of sequencing platforms, and is assembled into contigs. Genome sequence of this quality may…"
   },
   "map:2e95553f98d2": {
    "object": "SO:0000322",
@@ -40263,14 +40264,14 @@
    "label": "enhancer_blocking_element",
    "source": "so",
    "score": 0.6553,
-   "definition": "A transcriptional cis regulatory region that when located between an enhancer and a gene's promoter prevents the enhancer from modulating the expression of the gene. Sometimes referred to as an insula"
+   "definition": "A transcriptional cis regulatory region that when located between an enhancer and a gene's promoter prevents the enhancer from modulating the expression of the gene. Sometimes referred to as an insula…"
   },
   "map:6a38a4c48735": {
    "object": "SO:0000627",
    "label": "insulator",
    "source": "so",
    "score": 0.6475,
-   "definition": "A regulatory region that 1) when located between a CRM and a gene's promoter prevents the CRM from modulating that genes expression and 2) acts as a chromatin boundary element or barrier that can bloc"
+   "definition": "A regulatory region that 1) when located between a CRM and a gene's promoter prevents the CRM from modulating that genes expression and 2) acts as a chromatin boundary element or barrier that can bloc…"
   },
   "map:74090abbdf98": {
    "object": "SO:0001678",
@@ -40312,7 +40313,7 @@
    "label": "fragment_assembly",
    "source": "so",
    "score": 0.626,
-   "definition": "A fragment assembly is a genome assembly that orders overlapping fragments of the genome based on landmark sequences. The base pair distance between the landmarks is known allowing additivity of lengt"
+   "definition": "A fragment assembly is a genome assembly that orders overlapping fragments of the genome based on landmark sequences. The base pair distance between the landmarks is known allowing additivity of lengt…"
   },
   "map:1d33b2e09112": {
    "object": "SO:0001876",
@@ -40340,7 +40341,7 @@
    "label": "ref_miRNA",
    "source": "so",
    "score": 0.6637,
-   "definition": "A ref_miRNA (RefSeq-miRNA) sequence is assigned at the creation of a new mature miRNA entry in a database. The ref_miRNA sequence designation remains unchanged even if a different isomiR is later show"
+   "definition": "A ref_miRNA (RefSeq-miRNA) sequence is assigned at the creation of a new mature miRNA entry in a database. The ref_miRNA sequence designation remains unchanged even if a different isomiR is later show…"
   },
   "map:90e2758f9c92": {
    "object": "SO:0002032",
@@ -40487,7 +40488,7 @@
    "label": "multiplexing_sequence_identifier",
    "source": "so",
    "score": 0.6045,
-   "definition": "A nucleic tag which is used in a ligation step of library preparation process to allow pooling of samples while maintaining ability to identify individual source material and creation of a multiplexed"
+   "definition": "A nucleic tag which is used in a ligation step of library preparation process to allow pooling of samples while maintaining ability to identify individual source material and creation of a multiplexed…"
   },
   "map:c5fce503020f": {
    "object": "SO:0001467",
@@ -40571,7 +40572,7 @@
    "label": "standard_draft",
    "source": "so",
    "score": 0.5521,
-   "definition": "The status of a whole genome sequence, where the data is minimally filtered or un-filtered, from any number of sequencing platforms, and is assembled into contigs. Genome sequence of this quality may "
+   "definition": "The status of a whole genome sequence, where the data is minimally filtered or un-filtered, from any number of sequencing platforms, and is assembled into contigs. Genome sequence of this quality may…"
   },
   "map:6966cdd1ccf4": {
    "object": "SO:0001297",
@@ -40669,7 +40670,7 @@
    "label": "multiplexing_sequence_identifier",
    "source": "so",
    "score": 0.7054,
-   "definition": "A nucleic tag which is used in a ligation step of library preparation process to allow pooling of samples while maintaining ability to identify individual source material and creation of a multiplexed"
+   "definition": "A nucleic tag which is used in a ligation step of library preparation process to allow pooling of samples while maintaining ability to identify individual source material and creation of a multiplexed…"
   },
   "map:3406108591e8": {
    "object": "SO:0001467",
@@ -40802,7 +40803,7 @@
    "label": "tRNA",
    "source": "so",
    "score": 0.6937,
-   "definition": "Transfer RNA (tRNA) molecules are approximately 80 nucleotides in length. Their secondary structure includes four short double-helical elements and three loops (D, anti-codon, and T loops). Further hy"
+   "definition": "Transfer RNA (tRNA) molecules are approximately 80 nucleotides in length. Their secondary structure includes four short double-helical elements and three loops (D, anti-codon, and T loops). Further hy…"
   },
   "map:67c0ab65a28d": {
    "object": "SO:0002129",
@@ -40844,7 +40845,7 @@
    "label": "standard_draft",
    "source": "so",
    "score": 0.6766,
-   "definition": "The status of a whole genome sequence, where the data is minimally filtered or un-filtered, from any number of sequencing platforms, and is assembled into contigs. Genome sequence of this quality may "
+   "definition": "The status of a whole genome sequence, where the data is minimally filtered or un-filtered, from any number of sequencing platforms, and is assembled into contigs. Genome sequence of this quality may…"
   },
   "map:9d87f4e8f21a": {
    "object": "SO:0001876",
@@ -40879,7 +40880,7 @@
    "label": "SNP",
    "source": "so",
    "score": 0.7577,
-   "definition": "SNPs are single base pair positions in genomic DNA at which different sequence alternatives exist in normal individuals in some population(s), wherein the least frequent variant has an abundance of 1%"
+   "definition": "SNPs are single base pair positions in genomic DNA at which different sequence alternatives exist in normal individuals in some population(s), wherein the least frequent variant has an abundance of 1%…"
   },
   "map:04c386d3505e": {
    "object": "SO:0001483",
@@ -40914,7 +40915,7 @@
    "label": "fragment_assembly",
    "source": "so",
    "score": 0.668,
-   "definition": "A fragment assembly is a genome assembly that orders overlapping fragments of the genome based on landmark sequences. The base pair distance between the landmarks is known allowing additivity of lengt"
+   "definition": "A fragment assembly is a genome assembly that orders overlapping fragments of the genome based on landmark sequences. The base pair distance between the landmarks is known allowing additivity of lengt…"
   },
   "map:c08012fc6beb": {
    "object": "SO:0001998",
@@ -41033,7 +41034,7 @@
    "label": "unspecified_indel",
    "source": "so",
    "score": 0.7001,
-   "definition": "A sequence alteration which includes an insertion or a deletion. This describes a sequence length change when the direction of the change is unspecified or when such changes are pooled into one catego"
+   "definition": "A sequence alteration which includes an insertion or a deletion. This describes a sequence length change when the direction of the change is unspecified or when such changes are pooled into one catego…"
   },
   "map:40def66dfe2e": {
    "object": "SO:0001577",

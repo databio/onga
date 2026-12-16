@@ -13,14 +13,18 @@
 #     over plain https into ../curation-workbench, where pyproject.toml expects it.
 #   - Settings -> Actions -> General -> Workflow permissions: tick "Allow GitHub
 #     Actions to create and approve pull requests".
-#   - A curator makes a read-only key on the website (the project's Approved
+#   - A curator makes a read-only key on the website (the project's Decisions
 #     page) and saves it here as the repository secret CURATE_API_KEY.
 #
 # A pull request opened with GITHUB_TOKEN starts no other workflow, so the
 # checks this job runs (make test, inside `cwb pull`) are the pull request's
 # checks. Each run rebuilds the branch from master, so the pull request always
 # holds every approved decision not yet merged; edits pushed to that branch by
-# hand are overwritten. The same thing on a laptop: `make curate-pull`.
+# hand are overwritten. `cwb pull` also writes the commit subject and the pull
+# request's title and body, which say what was decided and so change as
+# decisions are added. They contain text people typed: use them only as files or
+# quoted shell variables, never through a workflow expression. The same thing on
+# a laptop: `make curate-pull`.
 
 name: curate
 
@@ -74,7 +78,7 @@ jobs:
             echo "::error::Add the repository secret CURATE_API_KEY (a read-only key from $CWB_URL)."
             exit 1
           fi
-          uv run cwb pull onga --summary "$RUNNER_TEMP/summary.md"
+          uv run cwb pull onga --title "$RUNNER_TEMP/title.txt" --summary "$RUNNER_TEMP/summary.md"
           cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Open or update the pull request
@@ -94,11 +98,12 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -C "$BRANCH"
           git add -A
-          git commit -q -m "Apply decisions from curate.databio.org"
+          git commit -q -F "$RUNNER_TEMP/title.txt"
           git push --force origin "$BRANCH"
+          title="$(cat "$RUNNER_TEMP/title.txt")"
           if [ -n "$open_pr" ]; then
-            gh pr edit "$open_pr" --body-file "$RUNNER_TEMP/summary.md"
+            gh pr edit "$open_pr" --title "$title" --body-file "$RUNNER_TEMP/summary.md"
           else
             gh pr create --head "$BRANCH" --base "${{ github.event.repository.default_branch }}" \
-              --title "Apply decisions from curate.databio.org" --body-file "$RUNNER_TEMP/summary.md"
+              --title "$title" --body-file "$RUNNER_TEMP/summary.md"
           fi
