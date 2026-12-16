@@ -1,0 +1,49 @@
+# Run `make test` on every pull request, so a change someone proposes on GitHub
+# is checked before we merge it. It also catches a pull request that edits the
+# schema without running `make regen`.
+#
+# Pull requests can come from forks, so this job only gets read access and no
+# secrets. The daily pull request from curate.yml doesn't start this workflow
+# (GitHub skips ones opened with GITHUB_TOKEN); that job runs the same tests itself.
+
+name: test
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # The Sequence Ontology, for make test's SO id checks (so.obo is gitignored).
+  SO_OBO_URL: https://raw.githubusercontent.com/The-Sequence-Ontology/SO-Ontologies/master/Ontology_Files/so.obo
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Get curation-workbench (pyproject.toml expects it beside this repo)
+        run: git clone --depth 1 https://github.com/databio/curation-workbench ../curation-workbench
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Install
+        run: uv sync --frozen
+
+      - name: Get so.obo
+        run: |
+          mkdir -p embeddings/data/ontologies
+          curl -fsSL --retry 3 -o embeddings/data/ontologies/so.obo "$SO_OBO_URL"
+
+      - name: Test
+        run: make test
