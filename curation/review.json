@@ -50733,7 +50733,7 @@
     {
      "id": "links",
      "title": "Outside standards",
-     "question": "Does this class match an outside standard (DCAT, PROV-O, Phenopackets, ...)?",
+     "question": "Does this class match an outside standard?",
      "help": "Ported classes with no outside standard, or a web page instead of a term.",
      "answers_kind": "links",
      "count": 11,
