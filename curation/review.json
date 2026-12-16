@@ -2,7 +2,7 @@
  "_generated_by": "cwb review; do not edit",
  "version": 2,
  "title": "ONGA",
- "description": "ONGA (Ontology of Genomic Annotations) is a shared set of terms and fields for describing what is in a genomic data file.",
+ "description": "ONGA is the Ontology of Genomic Annotations. It provides terms and a schema for describing what is in a genomic data file.",
  "schema_fingerprint": "e38085a5f024c1fa78a37aafb48ce256d33e2e1aaacf26421251159b08599bfb",
  "decisions_next_id": "DEC-0159",
  "progress": {
@@ -25,7 +25,7 @@
      "id": "links",
      "title": "Links to other ontologies",
      "question": "Does this term match a term in another ontology (EDAM, SO, PATO, ...)?",
-     "help": "The AI matcher suggested a match, or a link was added and never checked.",
+     "help": "The AI model found possible matches, or there's a link that no one has checked.",
      "answers_kind": "links",
      "count": 165,
      "items": [
@@ -298,7 +298,7 @@
         }
        ],
        "reasons": [
-        "Used by 341 ENCODE files, but not linked to any outside ontology."
+        "341 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:43cd7a2093",
@@ -570,7 +570,7 @@
         }
        ],
        "reasons": [
-        "Used by 258 ENCODE files, but not linked to any outside ontology."
+        "258 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:b068e2ae2b",
@@ -1341,8 +1341,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 1,305 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "1,305 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:9403defafe0f",
@@ -1419,8 +1419,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 1,037 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "1,037 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:6fffb98e3330",
@@ -1497,7 +1497,7 @@
         }
        ],
        "reasons": [
-        "Used by 528 ENCODE files, but not linked to any outside ontology."
+        "528 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:3782726681",
@@ -1639,7 +1639,7 @@
         }
        ],
        "reasons": [
-        "Used by 9,964 ENCODE files, but not linked to any outside ontology."
+        "9,964 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:e81e8f80d7",
@@ -1857,7 +1857,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:510144154d32"
@@ -2759,7 +2759,7 @@
         }
        ],
        "reasons": [
-        "Not linked to any outside ontology."
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:a439ed8bc9",
@@ -3802,7 +3802,7 @@
         }
        ],
        "reasons": [
-        "Used by 402 ENCODE files, but not linked to any outside ontology."
+        "402 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:f3bfcb7744",
@@ -4074,7 +4074,7 @@
         }
        ],
        "reasons": [
-        "Used by 285 ENCODE files, but not linked to any outside ontology."
+        "285 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:a31a5c37c3",
@@ -4346,8 +4346,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 279 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "279 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:6fbe8adae439",
@@ -4424,8 +4424,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 275 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "275 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:56041b820b74",
@@ -5639,7 +5639,7 @@
         }
        ],
        "reasons": [
-        "Used by 4,676 ENCODE files, but not linked to any outside ontology."
+        "4,676 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:d06c1628e4",
@@ -6559,8 +6559,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:d90afd2c1bc7",
@@ -6636,8 +6636,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:7704f281e30c",
@@ -6713,7 +6713,7 @@
         }
        ],
        "reasons": [
-        "Not linked to any outside ontology."
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:a90811cd5f",
@@ -6854,8 +6854,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 8,556 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "8,556 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:57a09ef7139f",
@@ -6932,8 +6932,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 7,491 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "7,491 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:e744b59c405b",
@@ -7524,7 +7524,7 @@
         }
        ],
        "reasons": [
-        "Used by 194 ENCODE files, but not linked to any outside ontology."
+        "194 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:3d4476b46a",
@@ -8010,8 +8010,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 4,676 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "4,676 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:d4e64b4385f0",
@@ -8367,7 +8367,7 @@
         }
        ],
        "reasons": [
-        "Used by 2,879 ENCODE files, but not linked to any outside ontology."
+        "2,879 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:6489526887",
@@ -8509,8 +8509,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 2,382 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "2,382 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:3df15215a26c",
@@ -8587,8 +8587,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 2,379 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "2,379 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:41eb196b86d6",
@@ -8885,8 +8885,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 2,323 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "2,323 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:d3fbc72ec4f3",
@@ -8963,8 +8963,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 2,306 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "2,306 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:cbd5811ea962",
@@ -9041,8 +9041,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 2,306 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "2,306 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:e6f97ac2d731",
@@ -9130,7 +9130,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:5aae80893996"
@@ -9501,7 +9501,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:0e0dd48077a8"
@@ -9866,7 +9866,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:ea2c1e58eab5"
@@ -10784,8 +10784,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 301 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "301 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:08276e7d8ffe",
@@ -10862,7 +10862,7 @@
         }
        ],
        "reasons": [
-        "Not linked to any outside ontology."
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:a657ac5323",
@@ -11288,7 +11288,7 @@
         }
        ],
        "reasons": [
-        "Used by 5,508 ENCODE files, but not linked to any outside ontology."
+        "5,508 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:ff8c42a347",
@@ -11506,7 +11506,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:d5922d86a627"
@@ -11581,8 +11581,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 127 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "127 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:1c907969d037",
@@ -12195,8 +12195,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:426519e7bf01",
@@ -12283,7 +12283,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:38085355a756"
@@ -12686,8 +12686,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:d7f4b516acd7",
@@ -12774,7 +12774,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:7776d74fb6a1",
@@ -12904,7 +12904,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:eec2efa91726"
@@ -12990,7 +12990,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:f36470ec1f34"
@@ -13231,7 +13231,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:b595b50c4f21"
@@ -13563,7 +13563,7 @@
         }
        ],
        "reasons": [
-        "Not linked to any outside ontology."
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:482227d2cf",
@@ -13834,8 +13834,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:b6ed1e86e0fa",
@@ -13911,8 +13911,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:221651dabcbc",
@@ -13999,7 +13999,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:958c12c73e08",
@@ -14310,7 +14310,7 @@
         }
        ],
        "reasons": [
-        "Not linked to any outside ontology."
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:921b57bd54",
@@ -14866,8 +14866,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:06ce8046223e",
@@ -15704,7 +15704,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:6e31a529d918"
@@ -16272,8 +16272,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 2,246 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "2,246 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:08d96b1c0273",
@@ -16575,7 +16575,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:5b0b7c9af06b"
@@ -16864,8 +16864,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 936 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "936 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:7c51690c4dbd",
@@ -17232,7 +17232,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:e7269fb44775",
@@ -17362,7 +17362,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:bb83678a3c01",
@@ -17492,7 +17492,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:27505a949d01"
@@ -17889,7 +17889,7 @@
         }
        ],
        "reasons": [
-        "Not linked to any outside ontology."
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:6a2b6b7608",
@@ -19586,7 +19586,7 @@
         }
        ],
        "reasons": [
-        "Not linked to any outside ontology."
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:129fe66d1a",
@@ -19792,7 +19792,7 @@
         }
        ],
        "reasons": [
-        "Not linked to any outside ontology."
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:416c67b45d",
@@ -20009,7 +20009,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:f0f6c31e68cb"
@@ -20084,8 +20084,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 227 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "227 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:04c4582078dd",
@@ -20387,7 +20387,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:3184517f54ac"
@@ -20961,8 +20961,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Used by 110 ENCODE files, but not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "110 ENCODE files use this term, but it isn't linked to any other ontology."
        ],
        "findings": [
         "gap:bbb5808345f2",
@@ -21318,7 +21318,7 @@
         }
        ],
        "reasons": [
-        "Not linked to any outside ontology."
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:3b2ffbf3db",
@@ -21541,7 +21541,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:8644739cc88a"
@@ -21616,7 +21616,7 @@
         }
        ],
        "reasons": [
-        "Not linked to any outside ontology."
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:c7a1ef0efc",
@@ -22101,8 +22101,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:859b45751b59",
@@ -22398,8 +22398,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:cc15981c57f3",
@@ -22700,7 +22700,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:6c93feac995f"
@@ -22775,7 +22775,7 @@
         }
        ],
        "reasons": [
-        "Not linked to any outside ontology."
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:20245097dd",
@@ -23260,7 +23260,7 @@
         }
        ],
        "reasons": [
-        "Not linked to any outside ontology."
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:fe3483297c",
@@ -23531,8 +23531,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:c89882600d45",
@@ -23608,8 +23608,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:bca53331ff8a",
@@ -23685,8 +23685,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:4cd215097510",
@@ -23762,8 +23762,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:e393c4446d3e",
@@ -24310,8 +24310,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:dc2dae2cbaec",
@@ -24387,8 +24387,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:dcc17a93b1d5",
@@ -24464,8 +24464,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:3b14c79a959e",
@@ -24541,8 +24541,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:1972f1182e81",
@@ -24618,8 +24618,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:8e93320fddfc",
@@ -25367,8 +25367,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:e839f8b2f737",
@@ -25455,7 +25455,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:7c49d766153b",
@@ -25794,8 +25794,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:28ed28e1b2ea",
@@ -26015,7 +26015,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:7390c775e977",
@@ -27307,7 +27307,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:0cc63d31bb78",
@@ -27437,7 +27437,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:71906acfdf84"
@@ -27802,7 +27802,7 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies."
+        "The AI model didn't find a similar term in other ontologies."
        ],
        "findings": [
         "gap:43f20146866a"
@@ -27877,8 +27877,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:d395984ef2f2",
@@ -27954,8 +27954,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:c37689fa15b7",
@@ -28031,8 +28031,8 @@
         }
        ],
        "reasons": [
-        "The automatic matcher found nothing similar in other ontologies.",
-        "Not linked to any outside ontology."
+        "The AI model didn't find a similar term in other ontologies.",
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "gap:14ea0da65d93",
@@ -28536,7 +28536,7 @@
         }
        ],
        "reasons": [
-        "Not linked to any outside ontology."
+        "This term isn't linked to any other ontology."
        ],
        "findings": [
         "lint:no-mapping-at-all:54a28ff655",
@@ -29145,8 +29145,8 @@
     {
      "id": "duplicates",
      "title": "Near-duplicates",
-     "question": "Is this the same thing as another term, or two ideas glued together?",
-     "help": "The AI matcher found terms that read almost the same.",
+     "question": "Does this mean the same thing as another term, or combine two ideas?",
+     "help": "The AI model found terms that look similar.",
      "answers_kind": "duplicates",
      "count": 45,
      "items": [
@@ -30816,7 +30816,7 @@
         }
        ],
        "reasons": [
-        "Contains the facet word \"bidirectional\": it might be two ideas glued together."
+        "The name includes \"bidirectional\", so it might be combining two ideas."
        ],
        "findings": [
         "lint:residual-compound:34dc44cbe2",
@@ -34633,7 +34633,7 @@
     {
      "id": "keep-or-cut",
      "title": "Keep or cut",
-     "question": "Should this term exist at all?",
+     "question": "Should we keep this term?",
      "help": "Terms no ENCODE file uses, and values nothing refers to.",
      "answers_kind": "keep-or-cut",
      "count": 31,
@@ -34698,7 +34698,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:5203740d6b"
@@ -34786,7 +34786,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:a439ed8bc9"
@@ -34885,7 +34885,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:a913b82bb7"
@@ -34973,7 +34973,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:a90811cd5f"
@@ -35072,7 +35072,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:e11c588bde"
@@ -35171,7 +35171,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:ea05e819fe"
@@ -35276,7 +35276,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:cc05d9a6c9"
@@ -35375,7 +35375,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:faae708cd6"
@@ -35463,7 +35463,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:482227d2cf"
@@ -35551,7 +35551,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:a901b5ccb4"
@@ -35650,7 +35650,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:1054966091"
@@ -35749,7 +35749,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:5bfe3cbe43"
@@ -35848,7 +35848,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:077d3677ac"
@@ -35947,7 +35947,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:8ce7580b06"
@@ -36035,7 +36035,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:6a2b6b7608"
@@ -36134,7 +36134,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:0f65938b6f"
@@ -36222,7 +36222,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:da0a764560"
@@ -36310,7 +36310,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:1a6ba4f140"
@@ -36398,7 +36398,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:d645830693"
@@ -36497,7 +36497,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:c964d05829"
@@ -36596,7 +36596,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:0ae980e07e"
@@ -36684,7 +36684,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:fd186d754a"
@@ -36772,7 +36772,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:cb22813b4f"
@@ -36871,7 +36871,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:bddb824c75"
@@ -36970,7 +36970,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:152018710c"
@@ -37069,7 +37069,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:4724844e7e"
@@ -37168,7 +37168,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:c193970f83"
@@ -37256,7 +37256,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:49158a843b"
@@ -37355,7 +37355,7 @@
         }
        ],
        "reasons": [
-        "No ENCODE file uses this term."
+        "ENCODE doesn't have any files that use this term."
        ],
        "findings": [
         "lint:zero-usage-term:fd89da19e9"
@@ -37432,7 +37432,7 @@
         }
        ],
        "reasons": [
-        "Nothing else refers to this value."
+        "Nothing else in the schema uses this value."
        ],
        "findings": [
         "lint:orphan-facet-value:9af2e0e849"
@@ -37509,7 +37509,7 @@
         }
        ],
        "reasons": [
-        "Nothing else refers to this value."
+        "Nothing else in the schema uses this value."
        ],
        "findings": [
         "lint:orphan-facet-value:3421419977"
@@ -37607,7 +37607,7 @@
         }
        ],
        "reasons": [
-        "Definition is very short (28 characters)."
+        "This definition is only 28 characters long."
        ],
        "findings": [
         "lint:terse-description:6a2b6b7608"
@@ -37710,7 +37710,7 @@
         }
        ],
        "reasons": [
-        "Definition is very short (38 characters)."
+        "This definition is only 38 characters long."
        ],
        "findings": [
         "lint:terse-description:380022d043"
@@ -37813,7 +37813,7 @@
         }
        ],
        "reasons": [
-        "Definition is very short (37 characters)."
+        "This definition is only 37 characters long."
        ],
        "findings": [
         "lint:terse-description:0ae980e07e"
@@ -37894,7 +37894,7 @@
         }
        ],
        "reasons": [
-        "Definition is very short (23 characters)."
+        "This definition is only 23 characters long."
        ],
        "findings": [
         "lint:terse-description:1479c1e87a"
@@ -37975,7 +37975,7 @@
         }
        ],
        "reasons": [
-        "Definition is very short (23 characters)."
+        "This definition is only 23 characters long."
        ],
        "findings": [
         "lint:terse-description:60bdf995f7"
@@ -38056,7 +38056,7 @@
         }
        ],
        "reasons": [
-        "Definition is very short (28 characters)."
+        "This definition is only 28 characters long."
        ],
        "findings": [
         "lint:terse-description:d5a02302c0"
@@ -38137,7 +38137,7 @@
         }
        ],
        "reasons": [
-        "Definition is very short (19 characters)."
+        "This definition is only 19 characters long."
        ],
        "findings": [
         "lint:terse-description:4e4b8de83b"
@@ -38218,7 +38218,7 @@
         }
        ],
        "reasons": [
-        "Definition is very short (23 characters)."
+        "This definition is only 23 characters long."
        ],
        "findings": [
         "lint:terse-description:4f46322220"
@@ -38299,7 +38299,7 @@
         }
        ],
        "reasons": [
-        "Has no definition."
+        "This term doesn't have a definition."
        ],
        "findings": [
         "lint:enum-value-no-description:7256bf490f"
@@ -38380,7 +38380,7 @@
         }
        ],
        "reasons": [
-        "Has no definition."
+        "This term doesn't have a definition."
        ],
        "findings": [
         "lint:enum-value-no-description:0b091c0724"
@@ -38461,7 +38461,7 @@
         }
        ],
        "reasons": [
-        "Has no definition."
+        "This term doesn't have a definition."
        ],
        "findings": [
         "lint:enum-value-no-description:1f498e68b7"
@@ -38542,7 +38542,7 @@
         }
        ],
        "reasons": [
-        "Has no definition."
+        "This term doesn't have a definition."
        ],
        "findings": [
         "lint:enum-value-no-description:6e3e054c76"
@@ -38623,7 +38623,7 @@
         }
        ],
        "reasons": [
-        "Has no definition."
+        "This term doesn't have a definition."
        ],
        "findings": [
         "lint:enum-value-no-description:241ecc636a"
@@ -38704,7 +38704,7 @@
         }
        ],
        "reasons": [
-        "Has no definition."
+        "This term doesn't have a definition."
        ],
        "findings": [
         "lint:enum-value-no-description:2a724dd112"
@@ -38785,7 +38785,7 @@
         }
        ],
        "reasons": [
-        "Has no definition."
+        "This term doesn't have a definition."
        ],
        "findings": [
         "lint:enum-value-no-description:0a84b715ca"
@@ -38866,7 +38866,7 @@
         }
        ],
        "reasons": [
-        "Has no definition."
+        "This term doesn't have a definition."
        ],
        "findings": [
         "lint:enum-value-no-description:a362b7e507"
@@ -38947,7 +38947,7 @@
         }
        ],
        "reasons": [
-        "Has no definition."
+        "This term doesn't have a definition."
        ],
        "findings": [
         "lint:enum-value-no-description:22bff04eb1"
@@ -38995,8 +38995,8 @@
     {
      "id": "signoff",
      "title": "Sign-off",
-     "question": "Nothing was flagged. Is this right as it is?",
-     "help": "Nobody has checked this one yet.",
+     "question": "Does this look right?",
+     "help": "The automated checks didn't find a problem, but no one has reviewed this yet.",
      "answers_kind": "signoff",
      "count": 73,
      "items": [
@@ -46231,7 +46231,7 @@
         }
        ],
        "reasons": [
-        "Marked required, but it is not an identifier. Every required field is extra work for adopters."
+        "This field is required, but it isn't an identifier. Each required field makes the schema harder to adopt."
        ],
        "findings": [
         "lint:required-policy:a8b27e7419"
@@ -46375,7 +46375,7 @@
         }
        ],
        "reasons": [
-        "Marked required, but it is not an identifier. Every required field is extra work for adopters."
+        "This field is required, but it isn't an identifier. Each required field makes the schema harder to adopt."
        ],
        "findings": [
         "lint:required-policy:4e4d76a3c5"
@@ -46508,7 +46508,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:e81bdb3893"
@@ -46611,7 +46611,7 @@
         }
        ],
        "reasons": [
-        "Marked required, but it is not an identifier. Every required field is extra work for adopters."
+        "This field is required, but it isn't an identifier. Each required field makes the schema harder to adopt."
        ],
        "findings": [
         "lint:required-policy:8d51234535"
@@ -46755,7 +46755,7 @@
         }
        ],
        "reasons": [
-        "Marked required, but it is not an identifier. Every required field is extra work for adopters."
+        "This field is required, but it isn't an identifier. Each required field makes the schema harder to adopt."
        ],
        "findings": [
         "lint:required-policy:2f8fec7608"
@@ -46899,7 +46899,7 @@
         }
        ],
        "reasons": [
-        "Marked required, but it is not an identifier. Every required field is extra work for adopters."
+        "This field is required, but it isn't an identifier. Each required field makes the schema harder to adopt."
        ],
        "findings": [
         "lint:required-policy:a54b740006"
@@ -47043,7 +47043,7 @@
         }
        ],
        "reasons": [
-        "Marked required, but it is not an identifier. Every required field is extra work for adopters."
+        "This field is required, but it isn't an identifier. Each required field makes the schema harder to adopt."
        ],
        "findings": [
         "lint:required-policy:8d15ac9c19"
@@ -47187,7 +47187,7 @@
         }
        ],
        "reasons": [
-        "Marked required, but it is not an identifier. Every required field is extra work for adopters."
+        "This field is required, but it isn't an identifier. Each required field makes the schema harder to adopt."
        ],
        "findings": [
         "lint:required-policy:a58045b74a"
@@ -47331,7 +47331,7 @@
         }
        ],
        "reasons": [
-        "Marked required, but it is not an identifier. Every required field is extra work for adopters."
+        "This field is required, but it isn't an identifier. Each required field makes the schema harder to adopt."
        ],
        "findings": [
         "lint:required-policy:aa33953984"
@@ -47464,7 +47464,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:f7a793a4a4"
@@ -47556,7 +47556,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:1c7b6759a9"
@@ -47648,7 +47648,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:bf8022fef1"
@@ -47746,7 +47746,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:36d3cb859c"
@@ -47838,7 +47838,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:0ebd17ba79"
@@ -47930,7 +47930,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:70410002eb"
@@ -48022,7 +48022,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:d13d453660"
@@ -48114,7 +48114,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:9752cb643d"
@@ -48206,7 +48206,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:fb298d0bd7"
@@ -48298,7 +48298,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:2ffdc722f6"
@@ -48390,7 +48390,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:c7f7b9e34e"
@@ -48482,7 +48482,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:dd683019c9"
@@ -48574,7 +48574,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:feb73a38b5"
@@ -48666,7 +48666,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:155e8a8f87"
@@ -48758,7 +48758,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:e861788ed6"
@@ -48850,7 +48850,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:3babaa4264"
@@ -48942,7 +48942,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:ef9c1c787e"
@@ -49034,7 +49034,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:4d7a916ba4"
@@ -49126,7 +49126,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:8fea71e3df"
@@ -49218,7 +49218,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:bd321dff8f"
@@ -49310,7 +49310,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:389c460054"
@@ -49402,7 +49402,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:caf7a1d31b"
@@ -49494,7 +49494,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:a6ef5a06d7"
@@ -49586,7 +49586,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:e00b779c0c"
@@ -49678,7 +49678,7 @@
         }
        ],
        "reasons": [
-        "Has no examples."
+        "This field doesn't have any examples."
        ],
        "findings": [
         "lint:slot-no-examples:d19db35d4e"
@@ -49781,7 +49781,7 @@
         }
        ],
        "reasons": [
-        "Marked required, but it is not an identifier. Every required field is extra work for adopters."
+        "This field is required, but it isn't an identifier. Each required field makes the schema harder to adopt."
        ],
        "findings": [
         "lint:required-policy:d2badcae41"
@@ -49924,7 +49924,7 @@
         }
        ],
        "reasons": [
-        "Its text has a TODO or placeholder note."
+        "The description has a TODO or placeholder in it."
        ],
        "findings": [
         "lint:todo-marker:e81bdb3893"
@@ -50006,7 +50006,7 @@
         }
        ],
        "reasons": [
-        "Its text has a TODO or placeholder note."
+        "The description has a TODO or placeholder in it."
        ],
        "findings": [
         "lint:todo-marker:69d7cd0769"
@@ -50109,7 +50109,7 @@
         }
        ],
        "reasons": [
-        "Has a TODO note: '# TODO: Add vocabulary for checksum types'"
+        "The source file has a TODO note: '# TODO: Add vocabulary for checksum types'"
        ],
        "findings": [
         "lint:todo-marker:8ee33290db"
@@ -50201,7 +50201,7 @@
         }
        ],
        "reasons": [
-        "Definition is very short (26 characters)."
+        "This definition is only 26 characters long."
        ],
        "findings": [
         "lint:terse-description:f7a793a4a4"
@@ -50293,7 +50293,7 @@
         }
        ],
        "reasons": [
-        "Has a TODO note: '# TODO: change to a more specific type for geographical locations'"
+        "The source file has a TODO note: '# TODO: change to a more specific type for geographical locations'"
        ],
        "findings": [
         "lint:todo-marker:1c7b6759a9"
@@ -50385,7 +50385,7 @@
         }
        ],
        "reasons": [
-        "Definition is very short (22 characters)."
+        "This definition is only 22 characters long."
        ],
        "findings": [
         "lint:terse-description:bf8022fef1"
@@ -50488,7 +50488,7 @@
         }
        ],
        "reasons": [
-        "Has a TODO note: '# TODO: Implement conditional requirement for \"antibody_target\"'"
+        "The source file has a TODO note: '# TODO: Implement conditional requirement for \"antibody_target\"'"
        ],
        "findings": [
         "lint:todo-marker:5f228724d0"
@@ -50591,7 +50591,7 @@
         }
        ],
        "reasons": [
-        "Has a TODO note: '# TODO: ISO 8601 duration format not supported in linkml'"
+        "The source file has a TODO note: '# TODO: ISO 8601 duration format not supported in linkml'"
        ],
        "findings": [
         "lint:todo-marker:7f180d4ba3"
@@ -50685,7 +50685,7 @@
         }
        ],
        "reasons": [
-        "Has a TODO note: '# Planned future provenance slots (deferred — do not add yet):'"
+        "The source file has a TODO note: '# Planned future provenance slots (deferred — do not add yet):'"
        ],
        "findings": [
         "lint:todo-marker:92a7e2c453"
@@ -50733,7 +50733,7 @@
     {
      "id": "links",
      "title": "Outside standards",
-     "question": "Does this class line up with an outside standard (DCAT, PROV-O, Phenopackets, ...)?",
+     "question": "Does this class match an outside standard (DCAT, PROV-O, Phenopackets, ...)?",
      "help": "Ported classes with no outside standard, or a web page instead of a term.",
      "answers_kind": "links",
      "count": 11,
@@ -50777,7 +50777,7 @@
         }
        ],
        "reasons": [
-        "Does not point to any outside standard."
+        "This class isn't linked to any outside standard."
        ],
        "findings": [
         "lint:class-no-alignment:69d7cd0769"
@@ -50836,7 +50836,7 @@
         }
        ],
        "reasons": [
-        "Does not point to any outside standard."
+        "This class isn't linked to any outside standard."
        ],
        "findings": [
         "lint:class-no-alignment:09cfea9bb2"
@@ -50877,7 +50877,7 @@
        },
        "facts": [],
        "reasons": [
-        "Does not point to any outside standard."
+        "This class isn't linked to any outside standard."
        ],
        "findings": [
         "lint:class-no-alignment:721e18b79e"
@@ -50936,7 +50936,7 @@
         }
        ],
        "reasons": [
-        "Does not point to any outside standard."
+        "This class isn't linked to any outside standard."
        ],
        "findings": [
         "lint:class-no-alignment:f4e5ddcac2"
@@ -51018,7 +51018,7 @@
         }
        ],
        "reasons": [
-        "Points to a web page (phenopackets_info:individual.html), not to a term."
+        "This links to a web page (phenopackets_info:individual.html) instead of a term."
        ],
        "findings": [
         "lint:mapping-target-is-doc-link:d71d9c1c58"
@@ -51176,7 +51176,7 @@
         }
        ],
        "reasons": [
-        "Does not point to any outside standard."
+        "This class isn't linked to any outside standard."
        ],
        "findings": [
         "lint:class-no-alignment:6a41745885"
@@ -51247,7 +51247,7 @@
         }
        ],
        "reasons": [
-        "Does not point to any outside standard."
+        "This class isn't linked to any outside standard."
        ],
        "findings": [
         "lint:class-no-alignment:e2b78b75c9"
@@ -51372,7 +51372,7 @@
         }
        ],
        "reasons": [
-        "Does not point to any outside standard."
+        "This class isn't linked to any outside standard."
        ],
        "findings": [
         "lint:class-no-alignment:7e6ef9744c"
@@ -51437,7 +51437,7 @@
         }
        ],
        "reasons": [
-        "Does not point to any outside standard."
+        "This class isn't linked to any outside standard."
        ],
        "findings": [
         "lint:class-no-alignment:23161754a4"
@@ -51586,7 +51586,7 @@
         }
        ],
        "reasons": [
-        "Does not point to any outside standard."
+        "This class isn't linked to any outside standard."
        ],
        "findings": [
         "lint:class-no-alignment:ed35743208"
@@ -51675,7 +51675,7 @@
         }
        ],
        "reasons": [
-        "Does not point to any outside standard."
+        "This class isn't linked to any outside standard."
        ],
        "findings": [
         "lint:class-no-alignment:c3c640611c"
@@ -51808,8 +51808,8 @@
     {
      "id": "signoff",
      "title": "Sign-off",
-     "question": "Nothing was flagged. Is this right as it is?",
-     "help": "Nobody has checked this one yet.",
+     "question": "Does this look right?",
+     "help": "The automated checks didn't find a problem, but no one has reviewed this yet.",
      "answers_kind": "signoff",
      "count": 90,
      "items": [

@@ -17,41 +17,41 @@
 version: 2
 title: ONGA
 description: >-
-  ONGA (Ontology of Genomic Annotations) is a shared set of terms and fields for
+  ONGA is the Ontology of Genomic Annotations. It provides terms and a schema for
   describing what is in a genomic data file.
 
 reasons:
   no-mapping-at-all:
-    text: Not linked to any outside ontology.
+    text: This term isn't linked to any other ontology.
     hide_if: [unmapped-high-usage]
   unmapped-high-usage:
     pattern: 'has (?P<n>\d+) ENCODE files'
-    text: Used by {n:,} ENCODE files, but not linked to any outside ontology.
-    else: Used by many ENCODE files, but not linked to any outside ontology.
+    text: "{n:,} ENCODE files use this term, but it isn't linked to any other ontology."
+    else: Many ENCODE files use this term, but it isn't linked to any other ontology.
   unreviewed-mapping:
     pattern: "' (?P<link>\\S+ \\S+) has no mapping"
-    text: "Has a link nobody has checked: {link}."
-    else: "Has a link nobody has checked: {message}."
-  class-no-alignment: {text: Does not point to any outside standard.}
-  coverage-gap: {text: The automatic matcher found nothing similar in other ontologies.}
+    text: "No one has checked this link: {link}."
+    else: "No one has checked this link: {message}."
+  class-no-alignment: {text: "This class isn't linked to any outside standard."}
+  coverage-gap: {text: "The AI model didn't find a similar term in other ontologies."}
   mapping-suggestion: {hide: true}
   terse-description:
     pattern: 'is (?P<n>\d+) chars'
-    text: Definition is very short ({n} characters).
-    else: Definition is very short.
-  enum-value-no-description: {text: Has no definition.}
+    text: This definition is only {n} characters long.
+    else: This definition is very short.
+  enum-value-no-description: {text: "This term doesn't have a definition."}
   todo-marker:
     pattern: 'comment (?P<note>.*)$'
-    text: "Has a TODO note: {note}"
-    else: Its text has a TODO or placeholder note.
+    text: "The source file has a TODO note: {note}"
+    else: The description has a TODO or placeholder in it.
   similar-terms:
     pattern: 'similarity (?P<score>[\d.]+)'
     text: Reads almost the same as "{other}" ({score:.0%} similar).
     else: Reads almost the same as "{other}".
   residual-compound:
     pattern: 'contains facet word\(s\) (?P<words>.+?) and has no'
-    text: 'Contains the facet word "{words}": it might be two ideas glued together.'
-    else: It might be two ideas glued together.
+    text: 'The name includes "{words}", so it might be combining two ideas.'
+    else: This term might be combining two ideas.
   inline-enum:
     pattern: 'defined inside class module (?P<module>\S+)'
     text: Defined inside the class module "{module}" rather than in a vocabulary module.
@@ -62,12 +62,12 @@ reasons:
     else: Used by more than one class.
   mapping-target-is-doc-link:
     pattern: 'value (?P<target>\S+) is a documentation page'
-    text: Points to a web page ({target}), not to a term.
-    else: Points to a web page, not to a term.
-  zero-usage-term: {text: No ENCODE file uses this term.}
-  orphan-facet-value: {text: Nothing else refers to this value.}
-  required-policy: {text: "Marked required, but it is not an identifier. Every required field is extra work for adopters."}
-  slot-no-examples: {text: Has no examples.}
+    text: This links to a web page ({target}) instead of a term.
+    else: This links to a web page instead of a term.
+  zero-usage-term: {text: "ENCODE doesn't have any files that use this term."}
+  orphan-facet-value: {text: Nothing else in the schema uses this value.}
+  required-policy: {text: "This field is required, but it isn't an identifier. Each required field makes the schema harder to adopt."}
+  slot-no-examples: {text: "This field doesn't have any examples."}
 
 answers:
   links:
@@ -95,18 +95,18 @@ tracks:
       - id: links
         title: Links to other ontologies
         question: Does this term match a term in another ontology (EDAM, SO, PATO, ...)?
-        help: The AI matcher suggested a match, or a link was added and never checked.
+        help: The AI model found possible matches, or there's a link that no one has checked.
         rules: [mapping-suggestion, no-mapping-at-all, unmapped-high-usage, unreviewed-mapping, coverage-gap]
         answers_kind: links
       - id: duplicates
         title: Near-duplicates
-        question: Is this the same thing as another term, or two ideas glued together?
-        help: The AI matcher found terms that read almost the same.
+        question: Does this mean the same thing as another term, or combine two ideas?
+        help: The AI model found terms that look similar.
         rules: [similar-terms, residual-compound, inline-enum]
         answers_kind: duplicates
       - id: keep-or-cut
         title: Keep or cut
-        question: Should this term exist at all?
+        question: Should we keep this term?
         help: Terms no ENCODE file uses, and values nothing refers to.
         rules: [zero-usage-term, orphan-facet-value]
         answers_kind: keep-or-cut
@@ -118,8 +118,8 @@ tracks:
         answers_kind: definitions
       - id: signoff
         title: Sign-off
-        question: Nothing was flagged. Is this right as it is?
-        help: Nobody has checked this one yet.
+        question: Does this look right?
+        help: The automated checks didn't find a problem, but no one has reviewed this yet.
         rules: []
         fallback: true
         answers_kind: signoff
@@ -143,7 +143,7 @@ tracks:
         answers_kind: definitions
       - id: links
         title: Outside standards
-        question: Does this class line up with an outside standard (DCAT, PROV-O, Phenopackets, ...)?
+        question: Does this class match an outside standard (DCAT, PROV-O, Phenopackets, ...)?
         help: Ported classes with no outside standard, or a web page instead of a term.
         rules: [class-no-alignment, mapping-target-is-doc-link]
         answers_kind: links
@@ -155,8 +155,8 @@ tracks:
         answers_kind: structure
       - id: signoff
         title: Sign-off
-        question: Nothing was flagged. Is this right as it is?
-        help: Nobody has checked this one yet.
+        question: Does this look right?
+        help: The automated checks didn't find a problem, but no one has reviewed this yet.
         rules: []
         fallback: true
         answers_kind: signoff
