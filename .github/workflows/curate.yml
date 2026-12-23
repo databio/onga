@@ -9,8 +9,11 @@
 # sees the new commit and marks those decisions as applied.
 #
 # Setup (once):
-#   - github.com/databio/curation-workbench must be public: this job clones it
-#     over plain https into ../curation-workbench, where pyproject.toml expects it.
+#   - github.com/databio/curation-workbench is private, so this job reads it with
+#     a one-hour, read-only token from the databio-job-actions GitHub App. That
+#     needs the databio organization variable JOB_ACTIONS_APP_ID and secret
+#     JOB_ACTIONS_APP_KEY, both shared with this repo. The job checks that repo
+#     out and moves it to ../curation-workbench, where pyproject.toml expects it.
 #   - Settings -> Actions -> General -> Workflow permissions: tick "Allow GitHub
 #     Actions to create and approve pull requests".
 #   - A curator makes a read-only key on the website (the project's Decisions
@@ -57,8 +60,28 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Get curation-workbench (public repo, plain https)
-        run: git clone --depth 1 https://github.com/databio/curation-workbench ../curation-workbench
+      - name: Get a read-only token for curation-workbench
+        id: cwb-token
+        uses: actions/create-github-app-token@v2
+        with:
+          app-id: ${{ vars.JOB_ACTIONS_APP_ID }}
+          private-key: ${{ secrets.JOB_ACTIONS_APP_KEY }}
+          owner: databio
+          repositories: curation-workbench
+          permission-contents: read
+
+      # actions/checkout only writes inside the workspace, but pyproject.toml wants
+      # the checkout at ../curation-workbench, so it is moved there afterwards.
+      - name: Get curation-workbench (private repo)
+        uses: actions/checkout@v4
+        with:
+          repository: databio/curation-workbench
+          path: .curation-workbench
+          token: ${{ steps.cwb-token.outputs.token }}
+          persist-credentials: false
+
+      - name: Put curation-workbench where pyproject expects it
+        run: mv .curation-workbench ../curation-workbench
 
       - uses: astral-sh/setup-uv@v6
 
