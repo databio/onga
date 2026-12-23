@@ -1,10 +1,16 @@
-# Run `make test` on every pull request, so a change someone proposes on GitHub
-# is checked before we merge it. It also catches a pull request that edits the
-# schema without running `make regen`.
+# Run `make test` on pull requests from branches in this repo, so a proposed
+# change is checked before we merge it. It also catches a pull request that edits
+# the schema without running `make regen`.
 #
-# Pull requests can come from forks, so this job only gets read access and no
-# secrets. The daily pull request from curate.yml doesn't start this workflow
-# (GitHub skips ones opened with GITHUB_TOKEN); that job runs the same tests itself.
+# Pull requests from forks are skipped: `make test` needs the private repo
+# databio/curation-workbench, and GitHub gives a fork's pull request no secrets to
+# read it with. To test one, push its branch to this repo and run this workflow on
+# it. Look at the changes first: that runs the fork's code here.
+#
+# The private repo is read with a one-hour, read-only token from the
+# databio-job-actions GitHub App, set up as described in curate.yml. The daily
+# pull request from curate.yml doesn't start this workflow (GitHub skips ones
+# opened with GITHUB_TOKEN); that job runs the same tests itself.
 
 name: test
 
@@ -25,6 +31,7 @@ env:
 
 jobs:
   test:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -32,8 +39,28 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Get curation-workbench (pyproject.toml expects it beside this repo)
-        run: git clone --depth 1 https://github.com/databio/curation-workbench ../curation-workbench
+      - name: Get a read-only token for curation-workbench
+        id: cwb-token
+        uses: actions/create-github-app-token@v2
+        with:
+          app-id: ${{ vars.JOB_ACTIONS_APP_ID }}
+          private-key: ${{ secrets.JOB_ACTIONS_APP_KEY }}
+          owner: databio
+          repositories: curation-workbench
+          permission-contents: read
+
+      # actions/checkout only writes inside the workspace, but pyproject.toml wants
+      # the checkout at ../curation-workbench, so it is moved there afterwards.
+      - name: Get curation-workbench (private repo)
+        uses: actions/checkout@v4
+        with:
+          repository: databio/curation-workbench
+          path: .curation-workbench
+          token: ${{ steps.cwb-token.outputs.token }}
+          persist-credentials: false
+
+      - name: Put curation-workbench where pyproject expects it
+        run: mv .curation-workbench ../curation-workbench
 
       - uses: astral-sh/setup-uv@v6
 
